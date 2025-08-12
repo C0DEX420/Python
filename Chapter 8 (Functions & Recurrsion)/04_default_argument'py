@@ -1,0 +1,4 @@
+def GoodDay(name , ending="thank you"):
+    print(f"Good Day, {name}")
+    
+GoodDay("pratham")    
